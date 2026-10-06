@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hey, I'm Abishek
 
-<!--
-**abishek1508/abishek1508** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI & Data Science Student | AI/ML Developer | Builder 🚀
 
-Here are some ideas to get you started:
+> Building practical AI systems with **ML, Computer Vision, GenAI & Geospatial AI.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech I Use
+
+`Python` `SQL` `JavaScript` `React` `FastAPI`  
+`PyTorch` `TensorFlow` `OpenCV` `YOLO` `Pandas`  
+`PostgreSQL` `Firebase` `Docker` `Git` `Linux`
+
+### 🚀 Currently Building
+
+🛰️ **SatQuery AI** — Multimodal AI for Satellite Imagery  
+🧠 **Neuro-Adaptive Productivity Tracker** — AI-powered productivity  
+📁 **Smart File Organizer** — Intelligent desktop automation  
+👨‍🏫 **Smart Attendance** — Computer Vision + Web
+
+### 🎯 Interests
+
+`AI` • `Machine Learning` • `Computer Vision`  
+`LLMs` • `VLMs` • `Geospatial AI` • `Data Science`
+
+### 🔗 Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/abishekarther)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+
+---
+
+```python
+learn → build → break → fix → repeat 🚀
+```
